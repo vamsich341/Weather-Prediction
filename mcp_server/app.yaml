@@ -1,0 +1,12 @@
+# Databricks App configuration for Weather MCP Server
+# Deploys FastMCP server as a Databricks App for Agent Bricks integration
+
+command:
+  - python
+  - weather_mcp_server.py
+
+env:
+  - name: HOST
+    value: "0.0.0.0"
+  - name: PORT
+    value: "8000"

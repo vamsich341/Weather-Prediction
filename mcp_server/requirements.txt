@@ -1,0 +1,7 @@
+# Weather MCP Server Dependencies
+# No API keys required - using free NWS API
+
+fastmcp>=0.1.0
+requests>=2.31.0
+uvicorn>=0.27.0
+starlette>=0.36.0
